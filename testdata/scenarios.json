@@ -1,0 +1,20 @@
+{
+  "schema": "plat.sdk-smoke.v1",
+  "note": "One list of steps, run by sdk/python/smoke.py, sdk/typescript/smoke.ts and go/sdk-go/cmd/smoke against a live API (PLAT_SMOKE_BASE_URL, PLAT_ACCESS_TOKEN). 'mock' is the answer the runners' --self-test server gives; a live run ignores it. Read-only steps only.",
+  "steps": [
+    {
+      "name": "locations list answers with a body",
+      "operation": "Locations_list",
+      "params": {},
+      "expect": {"kind": "ok"},
+      "mock": {"status": 200, "body": {"items": []}}
+    },
+    {
+      "name": "an unknown instance is refused with a typed problem",
+      "operation": "Instances_get",
+      "params": {"project": "smoke-no-such-project", "location": "lab-de1", "instance": "no-such-instance"},
+      "expect": {"kind": "problem", "status": [401, 403, 404]},
+      "mock": {"status": 404, "body": {"type": "about:blank", "title": "Not found", "status": 404, "code": "not_found"}}
+    }
+  ]
+}
