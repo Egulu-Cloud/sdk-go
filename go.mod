@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+module egulu.cloud/sdk/go
+
+go 1.27
+
+toolchain go1.27.4
