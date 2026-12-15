@@ -1,18 +1,12 @@
-<p align="center">
-  <a href="https://egulu.cloud/"><img src="https://raw.githubusercontent.com/Egulu-Cloud/.github/main/profile/egulu.png" width="72" alt="Egulu"></a>
-</p>
+# Egulu Cloud SDK for Go
 
-<h1 align="center">Egulu Cloud SDK for Go</h1>
+[![Release v0.1.0](docs/release.svg)](https://github.com/Egulu-Cloud/sdk-go/releases/tag/v0.1.0) [![Go · 1.27+](docs/runtime.svg)](#install) [![Apache License 2.0](docs/license.svg)](LICENSE)
 
-<p align="center">Integrate the Egulu Cloud API into a Go service without external module dependencies.</p>
+Call the Egulu API from a Go service with a request deadline and no third-party module dependencies.
 
-<p align="center">
-  <a href="https://github.com/Egulu-Cloud/sdk-go/releases/tag/v0.1.0">v0.1.0</a> &nbsp;·&nbsp;
-  <a href="https://egulu.cloud/developers">Documentation</a> &nbsp;·&nbsp;
-  <a href="https://docs.egulu.cloud/api/">API reference</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Egulu-Cloud/sdk-go/issues">Issues</a> &nbsp;·&nbsp;
-  <a href="https://egulu.cloud/">Egulu Cloud</a>
-</p>
+[**Install**](#install) &nbsp; · &nbsp; [First request](#list-locations-with-a-deadline) &nbsp; · &nbsp; [Documentation](https://egulu.cloud/developers) &nbsp; · &nbsp; [API reference](https://docs.egulu.cloud/api/) &nbsp; · &nbsp; [Issues](https://github.com/Egulu-Cloud/sdk-go/issues)
+
+[![GO example — client.Execute(ctx, "Locations_list", nil, nil)](docs/example.png)](#list-locations-with-a-deadline)
 
 ## Install
 
@@ -78,3 +72,5 @@ The [v0.1.0 release](https://github.com/Egulu-Cloud/sdk-go/releases/tag/v0.1.0) 
 - [Report a client issue](https://github.com/Egulu-Cloud/sdk-go/issues) with your SDK version and Go toolchain version. Include a minimal example using sample data.
 - For help with your account or project, email [support@egulu.cloud](mailto:support@egulu.cloud).
 - Report vulnerabilities privately to [security@egulu.cloud](mailto:security@egulu.cloud). Keep tokens, personal information and project details out of public issues.
+
+[Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Egulu Cloud](https://egulu.cloud/)

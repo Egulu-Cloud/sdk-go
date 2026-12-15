@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="24" viewBox="0 0 148 24" role="img">
+<title>Release · v0.1.0</title>
+<path fill="#2C354C" d="M0 0h84v24H0z"/><path fill="#2453C9" d="M84 0h64v24H84z"/>
+<path transform="translate(6 4) scale(.9)" d="M2 3h7l7 7-6 6-8-8z M6 6h.25" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="white" font-family="DejaVu Sans,Verdana,sans-serif" font-size="12" font-weight="600">
+<text x="27" y="16" textLength="48" lengthAdjust="spacingAndGlyphs">Release</text>
+<text x="93" y="16" textLength="46" lengthAdjust="spacingAndGlyphs">v0.1.0</text>
+</g></svg>

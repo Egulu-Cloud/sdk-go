@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="24" viewBox="0 0 178 24" role="img">
+<title>License · Apache 2.0</title>
+<path fill="#2C354C" d="M0 0h84v24H0z"/><path fill="#06715E" d="M84 0h94v24H84z"/>
+<path transform="translate(6 4) scale(.9)" d="M9 2v13m-4 0h8M2 5h14M4 5l-3 6h6zM14 5l-3 6h6z" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="white" font-family="DejaVu Sans,Verdana,sans-serif" font-size="12" font-weight="600">
+<text x="27" y="16" textLength="48" lengthAdjust="spacingAndGlyphs">License</text>
+<text x="93" y="16" textLength="76" lengthAdjust="spacingAndGlyphs">Apache 2.0</text>
+</g></svg>
