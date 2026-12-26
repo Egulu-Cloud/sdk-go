@@ -12,16 +12,16 @@ Call the Egulu API from a Go service with a request deadline and no third-party 
 
 ## Install
 
-Use Go 1.27 or later. The SDK declares the module path `egulu.cloud/sdk/go`. This example pins the release tag and resolves the module from a sibling checkout. Start in an empty directory.
+Use Go 1.27 or later. Start in an empty directory. The replacement tells Go to fetch the [published release](https://github.com/Egulu-Cloud/sdk-go/releases/tag/v0.1.0) from GitHub through the Go module proxy. Keep `egulu.cloud/sdk/go` as the import path in your code.
 
 ```sh
 go mod init example.com/locations
-git clone --branch v0.1.0 --depth 1 https://github.com/Egulu-Cloud/sdk-go.git ../egulu-sdk-go
-go mod edit -replace=egulu.cloud/sdk/go=../egulu-sdk-go
+go mod edit '-replace=egulu.cloud/sdk/go=github.com/Egulu-Cloud/sdk-go@v0.1.0'
 go get egulu.cloud/sdk/go@v0.1.0
+go mod verify
 ```
 
-For an existing project, skip `go mod init`. The replacement path is relative to `go.mod`. If your CI runner builds this project, check out the SDK at the same relative path.
+For an existing application, skip `go mod init`. Commit both `go.mod` and `go.sum` so your CI runner uses the same release. If you publish a library, your consumers must add the replacement in their own main module too.
 
 ## List locations with a deadline
 
