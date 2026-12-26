@@ -1,3 +1,5 @@
+<img src="./logo.png" width="104" alt="Egulu Cloud">
+
 # Egulu Cloud SDK for Go
 
 [![Release v0.1.0](docs/release.svg)](https://github.com/Egulu-Cloud/sdk-go/releases/tag/v0.1.0) [![Go · 1.27+](docs/runtime.svg)](#install) [![Apache License 2.0](docs/license.svg)](LICENSE)
