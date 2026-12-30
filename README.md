@@ -12,16 +12,25 @@ Call the Egulu API from a Go service with a request deadline and no third-party 
 
 ## Install
 
-Use Go 1.27 or later. Start in an empty directory. The replacement tells Go to fetch the [published release](https://github.com/Egulu-Cloud/sdk-go/releases/tag/v0.1.0) from GitHub through the Go module proxy. Keep `egulu.cloud/sdk/go` as the import path in your code.
+Use Go 1.27 or later. Run these commands in an empty directory.
 
 ```sh
 go mod init example.com/locations
-go mod edit '-replace=egulu.cloud/sdk/go=github.com/Egulu-Cloud/sdk-go@v0.1.0'
 go get egulu.cloud/sdk/go@v0.1.0
 go mod verify
 ```
 
-For an existing application, skip `go mod init`. Commit both `go.mod` and `go.sum` so your CI runner uses the same release. If you publish a library, your consumers must add the replacement in their own main module too.
+Skip `go mod init` in an existing module. Use `go get egulu.cloud/sdk/go` to select the latest compatible release. Import `egulu.cloud/sdk/go` in your code and commit `go.mod` and `go.sum`.
+
+### Upgrading from a GitHub replacement
+
+If you followed the previous instructions and your `go.mod` still maps `egulu.cloud/sdk/go` to `github.com/Egulu-Cloud/sdk-go`, remove that replacement from the module root. Keep any unrelated replacements.
+
+```sh
+go mod edit -dropreplace=egulu.cloud/sdk/go
+go get egulu.cloud/sdk/go@v0.1.0
+go mod verify
+```
 
 ## List locations with a deadline
 
@@ -65,7 +74,7 @@ Run `go run .` to print the response from `GET /v1/locations`. The request has a
 - [Pagination](pagination.go) includes `Paginate` to stream results and `CollectAll` to gather a complete collection.
 - [Credentials](credentials.go) describes how the SDK selects an access token.
 
-To run the SDK tests from the example directory, use `(cd ../egulu-sdk-go && go test ./...)`.
+To run the installed SDK's tests from your example directory, use `go test egulu.cloud/sdk/go`.
 
 ## Releases and support
 
